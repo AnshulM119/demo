@@ -9,24 +9,26 @@ export default function LandingPage() {
 
   return (
     <div className="flex flex-col min-h-screen bg-gray-900 text-white">
-      <header className="sticky top-0 z-50 px-4 lg:px-6 h-14 flex items-center bg-gray-900/80 backdrop-blur-sm">
-        <Link href="#" className="flex items-center justify-center">
-          <span className="text-lg font-bold font-headline">SMARTOPS</span>
-        </Link>
-        <nav className="ml-auto flex gap-4 sm:gap-6">
-          <Link
-            href="/login"
-            className="text-sm font-medium hover:underline underline-offset-4"
-          >
-            Log In
-          </Link>
-          <Button asChild>
-            <Link href="/login">Get Started</Link>
-          </Button>
-        </nav>
+      <header className="sticky top-0 z-50 px-4 lg:px-6 h-16 flex items-center bg-gray-900/80 backdrop-blur-sm border-b border-gray-800">
+        <div className="container flex items-center justify-between w-full">
+            <Link href="#" className="flex items-center justify-center">
+              <span className="text-lg font-bold font-headline">SMARTOPS</span>
+            </Link>
+            <nav className="flex items-center gap-6">
+              <Link
+                href="/login"
+                className="text-sm font-medium text-gray-300 hover:text-white transition-colors duration-300"
+              >
+                Log In
+              </Link>
+              <Button asChild variant="outline" className="bg-transparent border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 transform hover:scale-105">
+                <Link href="/login">Get Started</Link>
+              </Button>
+            </nav>
+        </div>
       </header>
       <main className="flex-1">
-        <section className="relative w-full h-[calc(100vh-3.5rem)] flex items-center justify-center">
+        <section className="relative w-full h-[calc(100vh-4rem)] flex items-center justify-center">
           {heroImage && (
             <Image
               src={heroImage.imageUrl}
@@ -46,6 +48,9 @@ export default function LandingPage() {
             <h1 className="text-3xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none font-headline text-white">
               Building Sustainable Infrastructure
             </h1>
+             <div className="max-w-[600px] mx-auto mt-4 text-gray-300 md:text-xl">
+              <p>Harness the power of AI to monitor, predict, and optimize your projects for a greener tomorrow.</p>
+            </div>
             <div className="absolute bottom-20 left-1/2 -translate-x-1/2 animate-bounce">
               <ChevronDown className="h-8 w-8 text-white" />
             </div>
