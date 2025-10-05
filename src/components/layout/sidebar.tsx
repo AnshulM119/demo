@@ -25,7 +25,7 @@ import type { NavItem } from '@/lib/types';
 import { cn } from '@/lib/utils';
 
 const navItems: NavItem[] = [
-  { title: 'Dashboard', href: '/', icon: LayoutDashboard },
+  { title: 'Dashboard', href: '/dashboard', icon: LayoutDashboard },
   { title: 'Real-time Monitor', href: '/monitor', icon: HardDrive },
   { title: 'Predictions', href: '/predictions', icon: BrainCircuit },
   { title: 'Site Map', href: '/map', icon: Map },
@@ -49,7 +49,7 @@ export function AppSidebar() {
         <SidebarMenu>
           {navItems.map((item) => {
             const isActive =
-              item.href === '/' ? pathname === '/' : pathname.startsWith(item.href);
+              item.href === '/dashboard' ? pathname === '/dashboard' : pathname.startsWith(item.href);
             return (
               <SidebarMenuItem key={item.title}>
                 <Link href={item.href} passHref>

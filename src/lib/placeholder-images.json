@@ -11,6 +11,12 @@
       "description": "A satellite view of an industrial site with markers.",
       "imageUrl": "https://images.unsplash.com/photo-1738502602077-0738750b1f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzaXRlJTIwbWFwfGVufDB8fHx8MTc1OTY1NTcxOXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "site map"
+    },
+    {
+      "id": "landing-hero",
+      "description": "Silhouetted construction site at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1678977252030-7498969ad360?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb25zdHJ1Y3Rpb24lMjBzdW5zZXR8ZW58MHx8fHwxNzU5NTkxMzU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "construction sunset"
     }
   ]
 }
