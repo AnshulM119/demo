@@ -1,13 +1,11 @@
-import { AppHeader } from '@/components/layout/header';
+
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { ThemeToggle } from '@/components/theme-toggle';
 import { Label } from '@/components/ui/label';
 
 export default function SettingsPage() {
   return (
-    <>
-      <AppHeader title="Settings" />
-      <main className="flex flex-1 flex-col gap-4 p-4 sm:px-6 sm:py-0 md:gap-8">
+      <main className="flex flex-1 flex-col gap-4 p-4 sm:px-6 sm:py-8 md:gap-8">
         <Card>
             <CardHeader>
                 <CardTitle className="font-headline">Application Settings</CardTitle>
@@ -35,6 +33,5 @@ export default function SettingsPage() {
             </CardContent>
         </Card>
       </main>
-    </>
   );
 }

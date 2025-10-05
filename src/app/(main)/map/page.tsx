@@ -1,4 +1,4 @@
-import { AppHeader } from '@/components/layout/header';
+
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
@@ -7,9 +7,7 @@ export default function MapPage() {
     const siteMapImage = PlaceHolderImages.find((img) => img.id === 'site-map');
 
   return (
-    <>
-      <AppHeader title="Digital Twin / Site Map" />
-      <main className="flex flex-1 flex-col gap-4 p-4 sm:px-6 sm:py-0 md:gap-8">
+      <main className="flex flex-1 flex-col gap-4 p-4 sm:px-6 sm:py-8 md:gap-8">
         <Card>
             <CardHeader>
                 <CardTitle className="font-headline">Site Map</CardTitle>
@@ -33,6 +31,5 @@ export default function MapPage() {
             </CardContent>
         </Card>
       </main>
-    </>
   );
 }
