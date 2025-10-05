@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { BarChart, BrainCircuit, ChevronDown, HardDrive } from 'lucide-react';
+import { BarChart, BrainCircuit, HardDrive } from 'lucide-react';
 
 export default function LandingPage() {
   const heroImage = PlaceHolderImages.find((img) => img.id === 'landing-hero');
@@ -41,24 +41,22 @@ export default function LandingPage() {
           <div className="absolute inset-0 bg-gradient-to-b from-gray-900/70 via-gray-900/50 to-transparent" />
            <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent" />
 
-          <div className="relative container px-4 md:px-6 text-center z-10 -mt-20">
-             <p className="text-xl text-gray-300">
-               SMARTOPS
-            </p>
-            <h1 className="text-3xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none font-headline text-white">
-              Building Sustainable Infrastructure
+          <div className="relative container px-4 md:px-6 text-center z-10">
+            <h1 className="text-4xl font-bold tracking-tighter sm:text-6xl xl:text-7xl/none font-headline text-white">
+              AI-Powered Sustainability
             </h1>
-             <div className="max-w-[600px] mx-auto mt-4 text-gray-300 md:text-xl">
-              <p>Harness the power of AI to monitor, predict, and optimize your projects for a greener tomorrow.</p>
-            </div>
-            <div className="absolute bottom-20 left-1/2 -translate-x-1/2 animate-bounce">
-              <ChevronDown className="h-8 w-8 text-white" />
+             <div className="max-w-[700px] mx-auto mt-6 text-gray-200 md:text-lg">
+              <p>Monitor, predict, and optimize your infrastructure projects for a greener future.</p>
             </div>
           </div>
         </section>
         <section className="w-full py-12 md:py-24 lg:py-32 bg-gray-900">
-          <div className="container px-4 md:px-6">
-            <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 lg:gap-12">
+          <div className="container px-4 md:px-6 text-center">
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">Key Features</h2>
+            <p className="mx-auto max-w-[700px] text-gray-400 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed mt-4">
+              Our platform provides the tools you need to achieve your sustainability goals.
+            </p>
+            <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-4 lg:gap-12 mt-12">
               <div className="flex flex-col items-center text-center">
                 <div className="mb-4 rounded-full bg-primary/10 p-4">
                   <div className="w-8 h-8 flex items-center justify-center text-cyan-400">
